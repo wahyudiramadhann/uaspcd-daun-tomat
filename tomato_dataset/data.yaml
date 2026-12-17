@@ -1,0 +1,21 @@
+names:
+- bacterial_spot
+- early_blight
+- healthy
+- late_blight
+- leaf_mold
+- mosaic_virus
+- septoria_spot
+- spotted_spider_mites
+- target_spot
+- yellow_leaf_curl
+nc: 10
+roboflow:
+  license: Public Domain
+  project: tomato-n9beu
+  url: https://universe.roboflow.com/tomato-leaf-diseases-0n4pp/tomato-n9beu/dataset/4
+  version: 4
+  workspace: tomato-leaf-diseases-0n4pp
+test: ../test/images
+train: ../train/images
+val: ../valid/images
